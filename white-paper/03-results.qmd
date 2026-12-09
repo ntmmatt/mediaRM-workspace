@@ -1,0 +1,77 @@
+# Results
+
+<!--
+WHAT GOES HERE (Results row, 40 points)
+
+Report what you found without saying what it means. The meaning goes in the Discussion.
+The rubric looks for:
+- descriptive statistics for every coded variable,
+- one inferential test per research question, each with its effect size, confidence interval,
+  and power statistics,
+- one robustness or alternative-specification check,
+- at least two figures and one table, each numbered, with a caption, with alt text for the
+  figures, and named in your text by number ("Figure 3.1 shows ...").
+
+HOW TO PASTE CODE
+1. Copy a chunk from your worksheet: from its first line, three backticks and {r}, down to its
+   closing three backticks.
+2. Paste it under the heading where its output belongs.
+3. To see the result, render the paper (README.md, Step 6).
+
+The setup chunk just below loads the packages for this whole file. Paste the line from your
+worksheet that reads your data file into it, under the library() lines. Your worksheet's
+line works here unchanged, because code in this paper runs from your workspace's top folder.
+-->
+
+```{r}
+#| label: setup
+#| include: false
+library(tidyverse)
+library(v2v)
+
+```
+
+## Descriptive Statistics
+
+<!--
+Write here: the counts or averages for every variable you coded, in sentences.
+
+THE TABLE. Paste the chunk that makes your table, then add two lines at the top of the chunk,
+right under its first line. Then type  %>%  at the end of its last line, and add one more line
+under it:  knitr::kable()  so it prints as a table. The two lines at the top, which you change
+to fit your table:
+#| label: tbl-counts
+#| tbl-cap: "How often each code appeared."
+The label must start with tbl- . In your text, write @tbl-counts and the rendered paper
+shows the table's number, such as "Table 3.1", as a link.
+-->
+
+## Figures
+
+<!--
+Paste each figure's chunk here, one under the other. Add three lines at the top of each chunk,
+right under its first line, and change them to fit your figure:
+#| label: fig-codes
+#| fig-cap: "Share of posts carrying each code."
+#| fig-alt: "A bar chart. The tallest bar is ..., the shortest is ...."
+The label must start with fig- and each label must be different. In your text, write
+@fig-codes and the rendered paper shows the figure's number, such as "Figure 3.1", as a link.
+Then write one sentence under each figure that says what it shows.
+-->
+
+## Tests of the Research Questions
+
+<!--
+Give each research question or hypothesis its own short heading here, such as  ### H1 .
+Under each one, paste the chunks that run its test, its effect size with the confidence
+interval, and its power. Then write the result as a sentence with its numbers. The model
+sentences are in the "Write it up" boxes of Chapter 13:
+https://aura-lab.siue.edu/v2v/chapters/chapter13.html
+-->
+
+## Robustness Check
+
+<!--
+Paste the chunk for your one robustness or alternative-specification check (the same test
+run another reasonable way), and write a sentence saying whether the result held.
+-->

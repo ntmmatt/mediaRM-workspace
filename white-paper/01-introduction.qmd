@@ -1,0 +1,30 @@
+# Introduction
+
+<!--
+WHAT GOES HERE (Introduction and framing row, 25 points)
+
+Paste and revise from your Research Proposal.
+
+- Your question, why it matters now, and the gap in what is known.
+- Your theoretical lens, and one rival lens that would predict something different.
+- Your research questions or hypotheses, each one traceable to the theory section.
+-->
+
+## The Question and the Gap
+
+<!-- Write or paste here: the question, why it matters now, and the gap, with sources cited. -->
+
+## The Theoretical Lens
+
+<!-- Write or paste here: your lens, and what it leads you to expect. -->
+
+## A Rival Lens
+
+<!-- Write or paste here: one rival lens, and what it would predict instead. -->
+
+## Research Questions and Hypotheses
+
+<!--
+Write or paste here: each research question or hypothesis on its own line, numbered
+(RQ1, H1, H2), each one following from the lens above.
+-->

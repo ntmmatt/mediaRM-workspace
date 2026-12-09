@@ -1,0 +1,31 @@
+# Discussion
+
+<!--
+WHAT GOES HERE (Discussion row, 40 points)
+
+Now say what the results mean. The rubric looks for each heading below.
+-->
+
+## The Findings and the Theory
+
+<!--
+Write here: what the findings mean within the theoretical literature. Which lens, yours or the
+rival, do they fit better, and where?
+-->
+
+## Significance and Size
+
+<!--
+Write here: whether each result was statistically significant, and, separately, how big the
+effect is in practice. Describe each effect size accurately: a small effect is small, even
+when p is below .05.
+-->
+
+## Limits
+
+<!--
+Write here: the study's limits, stated honestly. Include:
+- the single-coder design: one person coded every case,
+- the second-coder counterfactual: what a second coder would have added, and which finding
+  is most at risk without one.
+-->

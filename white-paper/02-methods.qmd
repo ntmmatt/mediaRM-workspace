@@ -1,0 +1,57 @@
+# Methods
+
+<!--
+WHAT GOES HERE (Methods row, 55 points, the largest row)
+
+Another researcher should be able to repeat your study from this section alone. Write it as
+what you DID. Paste and revise from your Research Proposal, Extended Codebook and Reliability
+Protocol, and Sampling Plan and Pilot.
+
+Methods cannot reach full credit without all three transparency markers: Data Provenance,
+Reliability, and Pre-registration and Departures. Each has its own heading below.
+-->
+
+## Unit of Analysis
+
+<!-- Write or paste here: what one case is in your study. -->
+
+## Population, Frame, and Sample
+
+<!--
+Write or paste here: the population, the sampling frame, the sampling method, and the corpus
+size with the reason it is large enough.
+-->
+
+## Data Provenance
+
+<!--
+Transparency marker 1. Write or paste here: the source of the material, the date range it
+covers, what you excluded, and why.
+-->
+
+## The Codebook
+
+<!--
+Write or paste here: how the codebook was built, and each variable in a sentence or two.
+The full codebook is in appendix-codebook.qmd: "The full codebook is in Appendix A."
+-->
+
+## Preparing the Data
+
+<!-- Write or paste here: the wrangling steps in plain words. -->
+
+## Reliability
+
+<!--
+Transparency marker 2. Write or paste here, from your pilot re-code (there is no second
+re-code): the statistic, its value, the procedure, the threshold you set, and one sentence
+naming the single-coder limitation as such.
+-->
+
+## Pre-registration and Departures
+
+<!--
+Transparency marker 3. Write or paste here: the dated pre-registration file in your project
+repository, cited by its path and its commit, and every place your study departed from it,
+each with its reason.
+-->

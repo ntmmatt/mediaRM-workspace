@@ -1,0 +1,12 @@
+# References {.unnumbered}
+
+<!--
+WHAT GOES HERE (Abstract and references row, 15 points, shared with index.qmd)
+
+Paste your reference list here, one entry per paragraph, in alphabetical order.
+- At least fifteen sources, at least ten of them peer-reviewed articles reporting original
+  research.
+- One citation and reporting style, the one you named on the first page, used for every entry.
+- Claim-first citations in the text: the claim, then the source in parentheses.
+- Every source you cite is in this list, and every entry here is cited.
+-->

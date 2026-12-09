@@ -1,0 +1,10 @@
+# Reflection {.unnumbered}
+
+<!--
+WHAT GOES HERE (Reflection row, 10 points)
+
+One paragraph that names all three:
+- what proved harder than you expected,
+- what your data could not answer,
+- what a second attempt would change.
+-->

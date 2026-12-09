@@ -1,0 +1,10 @@
+# Codebook
+
+<!--
+WHAT GOES HERE
+
+Paste your final codebook: every variable, with its definition, its codes, and its coding
+rules. Your Methods section points readers here ("The full codebook is in Appendix A").
+If your codebook is a Word file, open it, select everything, copy, and paste it here; the
+headings and lists come across as text you can tidy.
+-->
