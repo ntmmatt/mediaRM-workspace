@@ -1,7 +1,0 @@
-Reliability: Krippendorff's alpha
-
-  Items coded          9
-  Observed agreement   0.89
-  Krippendorff's alpha 0.738  (substantial (Landis & Koch 1977))
-
-  The same number, without v2v: irr::kripp.alpha(rbind(pass_1, pass_2), method = "nominal"), with the codes numbered
