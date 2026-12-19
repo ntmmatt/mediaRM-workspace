@@ -104,7 +104,7 @@ Build the same table for `viewer_band`.
 ```{r}
 #| label: freq-viewer-band
 analysis %>%
-  count(viewer_band) %>%
+  ___(___) %>%
   mutate(percent = round(100 * n / sum(n), 1))
 ```
 
@@ -118,7 +118,7 @@ Only thirty messages carry a code. Keep those rows first, or the table is mostly
 ```{r}
 #| label: freq-reaction
 analysis %>%
-  filter(!is.na(reaction_only)) %>%  # only the thirty coded messages I coded
+  filter(!is.na(___)) %>%  # only the thirty coded messages
   count(reaction_only) %>%
   mutate(percent = round(100 * n / sum(n), 1))
 ```
@@ -129,7 +129,7 @@ analysis %>%
 **Write:** two to three sentences for the client on the three tables: what they show, and what
 they do not. Name the numbers.
 
-*These tables show the percentages of messages in gaming and non-gaming channels, and by viewer band and message volume: small 27,766, medium 5,501, large 2,000. Gaming channels account for 31,309 messages (88.8%) and non-gaming 3,457 (9.8%). Small-audience channels account for 41 channels at 27,766 messages (78.7%), medium 7 channels at 5,501 messages (15.6%), and large 2 channels at 2,000 messages (5.7%). This does not show whether chat manifests differently across these categories; these are just counts, not the comparisons. The separate 30 coded messages showed a ratio of 4 reaction to 26 commentary type messages, noting most of the activity is commentary.*
+*Your answer:*
 
 ## Part 2: The three numbers
 
@@ -157,7 +157,7 @@ Fill the grouping variable, then the filter that keeps only your coded messages.
 #| label: length-by-group
 analysis %>%
   filter(!is.na(channel_type)) %>%
-  group_by(channel_type) %>%
+  ___(___) %>%
   summarize(
     n      = n(),
     mean   = mean(message_length, na.rm = TRUE),
@@ -166,8 +166,8 @@ analysis %>%
   )
 
 analysis %>%
-  filter(!is.na(reaction_only)) %>%
-  group_by(reaction_only) %>%
+  filter(!is.na(___)) %>%
+  group_by(___) %>%
   summarize(
     n      = n(),
     mean   = mean(message_length),
@@ -184,7 +184,8 @@ n `3457`, mean `33.7`, median `16`, sd `60.7`. Then one row for each of your two
 **Write:** two to three sentences for the client. Where do the mean and the median disagree, and
 what does the gap tell you about the shape of message length?
 
-*In gaming vs. non-gaming channels the message lengths are spread differently, with non-gaming messages showing a wider spread with 33.7 average characters and a sd of 60.7 and gaming with 28.5 and with a sd of 38.5. The sd would indicate that the variability in message length is higher in non-gaming channels. In every group the mean sits above the median starting with 29.0 vs 17 for all and, 28.5 vs 17 for gaming, 33.7 vs 16 for non-gaming. That gap is what right-skew looks like: a few very long messages pull the average up.
+*Your answer:*
+
 ## Part 3: The cross-tabulation
 
 ### Task 3.1: Viewer band by channel type
@@ -193,8 +194,8 @@ what does the gap tell you about the shape of message length?
 #| label: crosstab
 analysis %>%
   filter(!is.na(channel_type)) %>%
-  count(viewer_band, channel_type) %>%                   # viewer band as the rows, channel type as the columns
-  pivot_wider(names_from = channel_type, values_from = n, values_fill = 0)   # one column per channel type
+  count(___, ___) %>%                   # viewer band as the rows, channel type as the columns
+  pivot_wider(names_from = ___, values_from = n, values_fill = 0)   # one column per channel type
 ```
 
 **What you should see:** three rows of counts. `small`: `25309` gaming, `2457` non-gaming.
@@ -210,7 +211,7 @@ The same counts as shares of each band.
 analysis %>%
   filter(!is.na(channel_type)) %>%
   count(viewer_band, channel_type) %>%
-  group_by(viewer_band) %>%                           # shares within each band, not across the table
+  ___(viewer_band) %>%                           # shares within each band, not across the table
   mutate(share = round(n / sum(n), 3))
 ```
 
@@ -221,7 +222,7 @@ The large band has no non-gaming row.
 **Write:** two to three sentences for the client on the cross-tabulation. What does it show, and
 what can it not show yet?
 
-*In the viewer bands of L, M, and Small we have a cross tab percentage of gaming and non gaming. Gaming took all of the large viewer-band and most of the other bands, but this chart only shows the distribution of messages across these categories. Raw counts make gaming look enormous (31,309 vs 3,457). That's partly because there are 43 gaming channels and only 5 non-gaming channels — the imbalance is in the number of channels, not necessarily in how much each channel talks. Put them on equal footing by looking at shares within each band, and the gap narrows: 91.2% vs 8.8% in small, 80% vs 20% in medium. Still uneven, but not 9-to-1 uneven in the same way.*
+*Your answer:*
 
 ## Part 4: Figures
 
@@ -237,11 +238,11 @@ makes every bar the same height.
 
 ```{r}
 #| label: fig-band-type
-#| fig-alt: "This chart shows the share of messages in each viewer band that come from gaming and non-gaming channels."
+#| fig-alt: "YOUR TURN: one sentence saying what this chart shows."
 fig_band_type <- analysis %>%
   filter(!is.na(channel_type)) %>%
-  ggplot(aes(x = viewer_band, fill = channel_type)) +
-  geom_bar(position = "fill") +                        # every bar scaled to 100%
+  ggplot(aes(x = viewer_band, fill = ___)) +
+  geom_bar(position = "___") +                        # every bar scaled to 100%
   scale_y_continuous(labels = scales::percent_format()) +
   scale_fill_v2v() +
   labs(title   = "Channel type within each viewer band",
@@ -260,7 +261,7 @@ ggsave("figures/band-by-type.png", fig_band_type, width = 7, height = 4.5, dpi =
 
 **Write:** the disclosure sentence, then two to three sentences of interpretation.
 
-*This graph shows the proportion of messages from gaming and non-gaming channels within each viewer band of small, medium, and large numbers of viewers. The bars are scaled to 100% to show the relative distribution of channel types within each viewer band. Each is color coded to represent the 2 different channel types 43 are gaming and 5 non-gaming. 501 messages with no channel type are excluded, and the large band does not contain any non-gaming messages, so its bar is entirely gaming. This shows that gaming channels are more prevalent in the study then non-gaming chennels and that most of the messages are from gaming channels.*
+*Your answer:*
 
 ### Task 4.2: Message length by your code
 
@@ -268,16 +269,16 @@ The thirty coded messages, as a boxplot. Fill the variable on the x axis and the
 
 ```{r}
 #| label: fig-length-reaction
-#| fig-alt: "This chart shows the distribution of message lengths for each hand-coded message type."
+#| fig-alt: "YOUR TURN: one sentence saying what this chart shows."
 fig_length_reaction <- analysis %>%
   filter(!is.na(reaction_only)) %>%
-  ggplot(aes(x = reaction_only, y = message_length)) +
-  geom_boxplot(outlier.shape = NA) +   # no outlier dots here; the points below show every message
+  ggplot(aes(x = ___, y = message_length)) +
+  ___(outlier.shape = NA) +   # no outlier dots here; the points below show every message
   geom_jitter(width = 0.15, alpha = 0.6) +   # every one of the thirty, shown as a point
   labs(title   = "Message length by message type",
        x       = "Hand-coded message type",
        y       = "Characters",
-       caption = "Source: 30 hand-coded messages, 15 each from bobross and 15 from giantwaffle.") +
+       caption = "Source: 30 hand-coded messages, 15 each from bobross and giantwaffle.") +
   theme_v2v()
 
 fig_length_reaction
@@ -289,9 +290,7 @@ ggsave("figures/length-by-reaction.png", fig_length_reaction, width = 6, height 
 
 **Write:** the disclosure sentence, then two to three sentences of interpretation.
 
-*The outlier.shape = NA — was turned off since the boxplot's own outlier dots geom
-_jitter already show every message as a point.
-This boxplot shows the distribution of message lengths for each hand-coded message. The commentary mean was 25.8, and the sd was 27.6, with a max character count of 119. The reaction mean was 7.0, with a sd of 7.4, and a max character count of 18. The boxplot makes this visible giving a clear view of the message length and spread.*
+*Your answer:*
 
 ### Task 4.3: A figure of your own choice
 
@@ -301,29 +300,18 @@ labels, and caption, and keep the `fig_own <-` and `ggsave()` lines so the figur
 
 ```{r}
 #| label: fig-own
-#| fig-alt: "Histogram showing how many messages fall in each message-length range, with a log scale on the y axis."
+#| fig-alt: "YOUR TURN: one sentence saying what this chart shows."
 fig_own <- analysis %>%
-  filter(!is.na(message_length)) %>%
-  ggplot(aes(x = message_length)) + coord_cartesian(xlim = c(0, 500)) +
-  geom_histogram(binwidth = 10, color = "grey30") +
-  scale_y_log10(labels = scales::label_comma()) +
-  labs(
-    title = "Distribution of message lengths by number of messages",
-    x = "Message length in (characters)",
-    y = "Number of messages",
-    caption = "Source: v2v Twitch corpus, November 18 to 24, 2018."
-  ) +
-  theme_v2v()
+  ___  # YOUR TURN: the chart the menu writes, with its labs() filled in and + theme_v2v()
 
 fig_own
-ggsave("figures/own-choice.png", fig_own, width = 7, height = 6, dpi = 300)
-
+ggsave("figures/own-choice.png", fig_own, width = 7, height = 4.5, dpi = 300)
 ```
 
 **Write:** one sentence on why you chose this chart for this variable, the disclosure sentence,
 and two to three sentences of interpretation.
 
-*This histogram shows the distribution of message lengths, which is useful for understanding the typical length of messages in the dataset. This information can show a basic level of engagement. I chose the Log10 scale for the y-axis to better visualize the lower values in some length ranges, with a bin width of 10 characters to make the bars more visible. This distorts the y-axis but keeps all the data in the histogram on both axes without losing the overall pattern. Overall the chart shows a large group of short messages and a smaller group of longer messages.*
+*Your answer:*
 
 ## Part 5: Diagnostics behind each figure (MC 501)
 
@@ -334,7 +322,7 @@ to look reasonable, and where the outliers are, with the check shown.
 
 ```{r}
 #| label: diag-expected
-expected <- chisq.test(xtabs(~ viewer_band + channel_type, data = analysis))$expected   # the two categories of Task 3.1, in the same order
+expected <- chisq.test(xtabs(~ ___ + ___, data = analysis))$expected   # the two categories of Task 3.1, in the same order
 round(expected, 1)
 ```
 
@@ -353,9 +341,9 @@ coded %>%
   summarize(n = n(), sd = sd(message_length), iqr = IQR(message_length))
 
 coded %>%
-  group_by(reaction_only) %>%                                                                   # within each group
+  ___(reaction_only) %>%                                                                   # within each group
   filter(message_length > quantile(message_length, 0.75) + 1.5 * IQR(message_length)) %>%  # beyond the upper whisker
-  select(reaction_only, message_length, message.y)
+  select(reaction_only, message_length, message)
 ```
 
 **What you should see:** the sd of each of your two coded groups, then the messages beyond the
@@ -381,7 +369,7 @@ large (`31.1`) band's, and in every band the mean is above the median.
 **Write:** the diagnostics note for each of the three figures: shape, the assumption it bears
 on, and the outliers.
 
-*OK so from our 30 comment sample we have commentary with 26 and reaction at 4, making commentary the standard response with typically longer responses from the difference of the sd. Commentary character length had a mean of 25.8 and an sd of 27.6. Reaction had a mean of 7.0 and an sd of 7.4, showing shorter responses compared to commentary and the difference of the sd. With the 1.5 × IQR rule we have 5 outliers, 1 from reaction of repeating words, the 4 others are expected given the sd. The bar chart shows the distribution of message lengths across the three viewer bands, small medium and large. Gaming has the larger share across the bands with 91.2% smalls, 80% of mediums, and 100% of the large band with the few outliers. 501 messages with no channel were omitted.The chart cannot say if these differences are larger than chance. The histogram shows the distribution of message lengths with a log scale on the y axis to better visualize the lower values in some length ranges. The histogram shows a large group of short messages and a smaller group of longer messages, with a few outliers above 200 characters. The shape of the distribution is a left-skewed bars of desending length, indicating that most messages are short, but there are some longer messages that pull up the mean.*
+*Your answer:*
 
 ## Explain this stage to the client
 
@@ -392,8 +380,7 @@ numbers sit, not whether a difference is bigger than chance, and that is workshe
 column names, no jargon the manager would have to look up. Name the numbers that matter to
 them.
 
-* Gaming channels do look a lot different in engagement shown by the amount of characters used and number of comments in the comments section as well as the bar graph showing viewer distribution. The typical gaming chatter had 28.5 characters compared to 33.7 in the non gaming channels but had 88.8% of the chatter since there were 43 gaming channels. This means both do well for engagement but non-gaming channels tend to have better length in commentary as shown by the average length of characters. This analysis did not include the numbers for a comparison of the amount of commentary to volume of viewers but I would suggest that be the next step in the analysis. My sample of the data showed that few were reactionary versus commentary responses by a large margin of 86.7%. It has to be noted that small viewer counts were the most common and should be taken into account.
-*
+*Your paragraph:*
 
 ## Before you submit
 

@@ -1,0 +1,2 @@
+Remove-Item Alias:r -ErrorAction SilentlyContinue
+Set-Alias -Name R -Value R.exe -Force

@@ -85,13 +85,13 @@ sentence why that test and not another.
 
 **MC 501:** for each, also name one alternative test you rejected, and why.
 
-*H1: Viewer bands of small, medium, and large are associated with channel types of gaming and non-gaming. The appropriate test is a chi-square test because both variables are categorical. An alternative test could be a Fisher's exact test, but it is less suitable due to the larger sample size.*
+*H1:*
 
-*H2:30 sample messages with reaction and length,with a t-test i predict reaction messages will be shorter that non-reaction messages. An alternative test could be a Mann-Whitney U test, but it is less powerful for normally distributed data.*
+*H2:*
 
-*H3:Message length is associated with viewer band. The appropriate test is an ANOVA because the outcome is continuous and the predictor is categorical. An alternative test could be a Kruskal-Wallis test, but it is less powerful for normally distributed data.*
+*H3:*
 
-*H4:The message length is associated with the hour of the day it was sent. The appropriate test is a correlation or regression analysis because both variables are continuous. An alternative test could be a Spearman's rank correlation, but it is less powerful for normally distributed data.*
+*H4:*
 
 *Tests and reasons:*
 
@@ -115,7 +115,7 @@ options(scipen = 10)  # long numbers such as timestamps print in full; p-values 
 analysis <- read_rds("data/twitch_analysis.RDS") %>%
   transmute(
     outcome   = message_length,
-    group2    = reaction_only,        # your thirty hand-coded messages
+    group2    = ___,        # your thirty hand-coded messages
     group3    = factor(viewer_band),
     predictor = hour(ts),             # hour of the day, 0 to 23, in UTC
     cat_a     = factor(viewer_band),
@@ -135,7 +135,7 @@ glimpse(analysis)
 
 ```{r}
 #| label: chi-square
-counts <- xtabs(~ cat_a + cat_b, data = analysis)   # the two categories from the settings block
+counts <- xtabs(~ ___ + ___, data = analysis)   # the two categories from the settings block
 sum(counts)                                     # N: the messages the test used
 chi <- chisq.test(counts)
 chi
@@ -160,12 +160,12 @@ round(chi$stdres, 2)     # standardized residuals
 
 **Write:** one sentence naming the cell that drives the result.
 
-*The medium channel band has a sd of 25.68 and is significant for being so far under expectations.*
+*Your answer:*
 
 **Write:** the APA report of Test 1 (statistic, df, N, p, Cramér's V), then two to three sentences
 for the client on what it means for H1, with the effect size in words.
 
-*Our H1 says there would be an association between viewer bands and channel types and there is a weak one of V = 0.15, but didn't say how much or that they would not be evenly distributed. They were not even with the gaming channel band "medium" being off by the sd of negitive 25.68*
+*Your answer:*
 
 ## Part 3: Test 2, the t-test on your hand-coded variable
 
@@ -191,11 +191,10 @@ analysis %>%
 
 ### Task 3.2: The test and its effect size
 
-
 ```{r}
 #| label: t-test
-t.test(outcome ~ group2, data = analysis)     # your hand-coded variable
-cohens_d(outcome ~ group2, data = analysis)
+t.test(outcome ~ ___, data = analysis)     # your hand-coded variable
+cohens_d(outcome ~ ___, data = analysis)
 ```
 
 **What you should see:** `t`, `df`, and `p-value`, the mean of each group, then `Cohen's d` with
@@ -205,7 +204,7 @@ its 95% confidence interval. Your numbers depend on your codes.
 **Write:** the APA report of Test 2 (both means and SDs, t, df, p, n, Cohen's d), then two to three
 sentences for the client on what it means for H2. Say the size of the difference in characters.
 
-*Our numbers show a t value of 2.8744, a df value of 19.121, and a p value of .0097. Our mean difference is 25.85 vs 7 making commentery messages 18.8 characters longer (95% CI [5.13, 32.56]).Our cohens d is .72 wich is a medium to large effect. With only 4 reaction messages, though, the effect size is uncertain the d confidence interval crosses zero.*
+*Your answer:*
 
 ### Task 3.3: Power for this focal test (MC 501)
 
@@ -214,7 +213,7 @@ out: `pwr` solves for it.
 
 ```{r}
 #| label: power
-pwr::pwr.t2n.test(n1 = 26, n2 = 4,      # your two group sizes from Task 3.1
+pwr::pwr.t2n.test(n1 = ___, n2 = ___,      # your two group sizes from Task 3.1
                   sig.level = .05,
                   power = .80)                   # the usual target: an 80% chance of detecting it
 
@@ -230,7 +229,7 @@ pwr::pwr.t.test(d = 0.52,                        # the d you observed
 **Write:** what effect this sample could detect, and what that means for the null result in
 Task 3.2.
 
-*the sample may be underpowered to detect this small of an effect size. the sample size is relatively small, which reduces the power to detect smaller effects. a sample of at least 59 reactions  should produce a power > 0.80 no null effect was found with d = .72*
+*Your answer:*
 
 ## Part 4: Test 3, the one-way ANOVA
 
@@ -243,7 +242,7 @@ analysis %>%
   group_by(group3) %>%
   summarize(n = n(), mean = mean(outcome), sd = sd(outcome))
 
-fit_anova <- aov(outcome ~ group3, data = analysis)   # the three viewer bands
+fit_anova <- aov(outcome ~ ___, data = analysis)   # the three viewer bands
 summary(fit_anova)
 eta_squared(fit_anova)
 ```
@@ -272,7 +271,7 @@ sentences for the client on what it means for H3, with the effect size in words.
 
 **MC 501:** add the spread across the groups, Welch's result, and which bands differ.
 
-*Test 3 band differences are M-S P = .55 with L-to-S and L-to-M withP = .001 with -11 characters difference. the large band has significantly shorter messages than the small or medium bands.*
+*Your answer:*
 
 ## Part 5: Test 4, the linear regression
 
@@ -280,7 +279,7 @@ sentences for the client on what it means for H3, with the effect size in words.
 
 ```{r}
 #| label: regression
-fit_lm <- lm(outcome ~ predictor, data = analysis)   # the hour of the day
+fit_lm <- lm(outcome ~ ___, data = analysis)   # the hour of the day
 summary(fit_lm)
 ```
 
@@ -317,14 +316,14 @@ the client on what it means for H4, with the slope in characters per hour.
 
 **MC 501:** add the standardized slope and what the residual plots show.
 
-*With our 4 test our Chi-square test was V = .15 our T-test was d = .72 medum-large with n = 4. our anova test at η² = .004, driven by the large band. And our regression test showed a null, R² = 0.00008*
+*Your answer:*
 
 ## Part 6: Significance against size (MC 501)
 
 **Write:** one paragraph, across all four results, that separates statistical significance from
 practical size, the way a reviewer would want it.
 
-*Our results show the large band in the non-gaming channel have the most characters in their messages. Chi-square: viewer band and channel type are related but weakly (V = 0.15) our t-test commentary messages are longer than reaction messages by 18.8 characters (d = 0.72) the anova test shows a small effect size (η² = 0.004) of the varation with the difference being in the large band being shorter. The regression test showed a null effect (R² = 0.00008). p = .10*
+*Your answer:*
 
 ## Explain this stage to the client
 
@@ -337,7 +336,7 @@ type, its audience) varies across about fifty channels, not tens of thousands of
 it is weaker evidence than its message count suggests. No R, no column names, no jargon the
 manager would have to look up.
 
-*The big finding is that channel size matters, large-audience channels write noticeably shorter messages, about 11 characters shorter. Whether a channel is gaming or not matters much less. We ran 4 test and they showed that the large band has fewer characters in its messages. The second test shows an association and indicated a very weak relationship between viewer band and channel type. The third test showed that commentary messages are longer than reaction messages by 18.8 characters on average.  The forth test showed no significant association between the hour and message length. This is not a reflection of Twitch as a whole. The sample size of 50 channels reactions was only 4 of 30 so confidence is low without a larger sample.*
+*Your paragraph:*
 
 ## Before you submit
 

@@ -1,12 +1,27 @@
 # References {.unnumbered}
 
-<!--
-WHAT GOES HERE (Abstract and references row, 15 points, shared with index.qmd)
+Bækgaard, M., Christensen, J., Dahlmann, C. M., Mathiasen, A., & Petersen, N. B. G. (2023). Of "welfare queens" and "poor Carinas": Social constructions, deservingness messaging and the mental health of welfare clients. British Journal of Political Science, 53(2), 594–612.
 
-Paste your reference list here, one entry per paragraph, in alphabetical order.
-- At least fifteen sources, at least ten of them peer-reviewed articles reporting original
-  research.
-- One citation and reporting style, the one you named on the first page, used for every entry.
-- Claim-first citations in the text: the claim, then the source in parentheses.
-- Every source you cite is in this list, and every entry here is cited.
--->
+Entman, R. M. (1993). Framing: Toward clarification of a fractured paradigm. Journal of Communication, 43(4), 51–58.
+
+Gilens, M. (1996). Race and poverty in America: Public misperceptions and the American news media. Public Opinion Quarterly, 60(4), 515–541.
+
+Gollust, S. E., Nelson, Q. M., Crane, C., Murad, Y., & Tait, M. E. (2025). News media coverage of the U.S. social safety net: Themes and gaps from a scoping review. BMC Public Health, 25(1), Article 3163. https://doi.org/10.1186/s12889-025-23875-x
+
+Hall, S. (1973). Encoding and decoding in the television discourse (Occasional Paper No. 7). Centre for Contemporary Cultural Studies, University of Birmingham.
+
+Hardacre, J., Clough, E., & Muggleton, E. (2024). Poverty porn and perceptions of agency: An experimental assessment. Political Studies Review, 22(2), 347–364.
+
+Hayes, A. F., & Krippendorff, K. (2007). Answering the call for a standard reliability measure for coding data. Communication Methods and Measures, 1(1), 77–89.
+
+Iyengar, S. (1991). Is anyone responsible? How television frames political issues. University of Chicago Press.
+
+McKeown, J., Wang, A. W., & Ye, M. (2025). A corpus-based, class-sensitive contrastive analysis of attitudinal responses to the YouTube series Britain's Forgotten Men. Corpora, 20(2), 181–204.
+
+Paterson, L. L., Coffey-Glover, L., & Peplow, D. (2016). Negotiating stance within discourses of class: Reactions to Benefits Street. Discourse & Society, 27(2), 195–214.
+
+Rose, M., & Baumgartner, F. R. (2013). Framing the poor: Media coverage and U.S. poverty policy, 1960–2008. Policy Studies Journal, 41(1), 22–53.
+
+van der Bom, I., Grainger, K., Paterson, L. L., & Peplow, D. (2018). 'It's not the fact they claim benefits but their useless, lazy, drug taking lifestyles we despise': Analysing audience responses to Benefits Street using live tweets. Discourse, Context & Media, 21, 36–45.
+
+

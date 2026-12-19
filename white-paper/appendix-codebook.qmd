@@ -1,10 +1,68 @@
 # Codebook
 
-<!--
-WHAT GOES HERE
+This codebook is for a study asking whether, when poverty is represented, it is framed as thematic — part of a larger problem — or episodic — the person's own fault. It then asks whether the person displays agency or whether the video depicts them as hopeless. The material is YouTube comments and one-minute video segments from Benefits Street Episodes 7 and 8, collected on October 30, 2026. The corpus is two full episodes, which is 86 one-minute segments, plus 300 random comments on those episodes, 150 comments from each.
 
-Paste your final codebook: every variable, with its definition, its codes, and its coding
-rules. Your Methods section points readers here ("The full codebook is in Appendix A").
-If your codebook is a Word file, open it, select everything, copy, and paste it here; the
-headings and lists come across as text you can tidy.
--->
+Unit of analysis: Two units. Video segments (one minute each) are the unit for Variable 3 (Agency Depiction). YouTube comments are the unit for Variable 2 (Episodic vs. Thematic).
+
+Variable 2: Episodic vs. Thematic Framing
+
+| Part | Content |
+|---|---|
+| Conceptual definition and source | Whether the commenter frames poverty as a specific individual story (episodic) or as a more systemic issue (thematic). This follows Iyengar's (1991) distinction between episodic and thematic framing. |
+| Operational definition |Read the whole comment. Mark 1 if the comment focuses on a specific person, family, or incident without connecting it to a broader pattern. Mark 2 if the comment discusses poverty as a general condition, connects it to systemic causes, or references groups rather than individuals. Mark 3 if both appear. Mark 0 if no framing is present. |
+| Level of measurement | Nominal: named categories with no order. |
+| Coded values | 0 = none, 1 = episodic, 2 = thematic, 3 = both |
+| Edge-case rules |1. "That one guy is lazy", or "welfare queen" = 1 (episodic). 2. "These people are trapped by the system" = 2 (thematic). 3. "That family is struggling and so are thousands of others" = 3 (both). 4. "This show is fake" = 0. |
+| Validity sentence | I would doubt this variable if most codes came from comments that are = 0 (neither), since that would indicate a continued reference to the show and not the coding. |
+
+General Rules. When a commenter describes their own circumstances, code by the generalization the comment draws, not by the personal detail. A self-description that generalizes to a system is coded 2; one that does not generalize is coded 0. Framing is determined by the comment's unit of focus, not its emotional tone. A comment focused on a specific person, family, or case is episodic whether it expresses sympathy or hostility. A comment focused on systems, policies, or groups is thematic.
+
+Coding Examples — comments picked at random from Episode 7 and 8 of Benefits Street:
+
+0 = none: "these people actually repulse me... poor children." / "like the story." / "Fantastic documentary series. Blows my mind how good it is."
+
+1 = episodic: "I feel so sad for kids with parents like this." / "zero reason to not have a job when you have a kid." / "Force them to clean the streets."
+
+2 = thematic: "they're doing the best they can smh these comments" / "I'm also on benefits in Sweden… my home is always spotless… This is ridiculous and there are no excuses"
+
+3 = both: "Think it is generational poverty only way to survive is a baby and benefits." / "It's sad that this is all they know… It might stop the cycle." / "I used to think giving people free money to help out was a good thing… it creates a dependency that almost ruins your life."
+
+| Part | Content |
+|---|---|
+| Conceptual definition and source | Whether the video depicts residents as having agency — the capacity to make decisions, pursue goals, or act on their circumstances — or as passive, acted upon by forces beyond their control. This follows the distinction between "static" figures who lack mobility and "dynamic" figures who are driven and motivated. It also follows experimental research showing that negative portrayals of poverty reduce perceived agency (Clough, Hardacre, & Muggleton, 2024). |
+| Operational definition | Watch the full one-minute segment. Mark 1 (passive) if the segment predominantly shows residents being acted upon, sitting, waiting, receiving instructions, and with no goal-directed action shown. Mark 2 (agentic) if the segment predominantly shows a resident making a decision, pursuing a goal, or acting on their circumstances. Mark 3 (both) if the segment clearly shows both within the minute, with neither dominating. Mark 0 (no depiction) if no resident appears. |
+| Level of measurement | Nominal: named categories with no order. Allows counts, percentages, chi-square. Rules out mean. |
+| Coded values | 0 = no depiction, 1 = passive (lacks agency), 2 = agentic (has agency), 3 = both. |
+| Edge-case rules | A segment shows a resident sitting silently while a narrator describes their circumstances = 1 (passive). A segment shows a resident arguing with a caseworker, making a phone call to fight an eviction = 2 (agentic). A segment shows a resident passive in one shot but actively organizing in another = 3 (both). A segment shows only the news crew or an empty street = 0 (no depiction). |
+| Validity sentence | I would doubt this variable if most codes came from (no depiction), since the show is based on the families' lives. |
+
+General Rules.
+Agency is coded only for the resident shown in the segment. Actions by helpers, officials, groups, or organizations acting on the resident are not coded as the resident's agency. If no resident acts, code 0. An action directed at improving circumstances counts as agentic even when it fails or is hampered. Contemplation, reflection, and solitary thought are not coded as agentic; the variable measures observable action directed at changing circumstances.
+
+Coding Examples — active or passive agency in 1-minute sections of Benefits Street Episodes 7 & 8:
+
+0 = no depiction: 13:00–14:00 Community beautification group talks to residents. EPS8 / 36:00–37:00 Prepping for a wedding. EPS8
+
+1 = passive: 37:00–38:00 Sitting at home. EPS7 / 2:00–3:00 Smoking and complaining. EPS8 / 6:00–7:00 Sitting on porch harassing neighbors. EPS8 / 35:00–36:00 Hanging out on the street at night. EPS8
+
+2 = agentic: 32:00–33:00 Self contemplation alone. EPS7 / 9:00–10:00 Talking with and about rent and landlord. EPS8 / 30:00–31:00 Walking to a new area to find a new home. EPS8
+
+3 = both: 20:00–21:00 Struggling to dress kids, odd people drinking outside the front door as Shore Staffing agent arrives. EPS7 / 27:00–28:00 Working with DPS helper but lacks ability. EPS7 / 27:00–28:00 Cussing the suits walking down the street, but being nice. EPS8
+
+Reliability Protocol
+The Statistic and Its Threshold
+Krippendorff's alpha is the best formula for this type of content analysis: single coder, multi-categorical study with nominal measurables. Hayes and Krippendorff (2007) argued that this formula works better than Cohen's kappa since kappa has no true zero point and relies on assumptions that do not fit this scenario, like exactly two coders. Alpha also corrects for chance agreement, and kappa inflates the reliability score when coders disagree systematically, making unreliable data look reliable (Hayes & Krippendorff, 2007).
+
+Percent agreement alone is not enough. The article says percent agreement is "flawed in nearly all important respects." The article defines reliability types as stability, reproducibility, and accuracy. Reproducibility is "arguably the strongest and most feasible kind to test." The statistical value used here is an intracoder reliability (stability), not intercoder agreement, which is required because I am a single coder. A stability figure is a weaker claim than agreement between two coders and cannot be reported as if it were one. Hayes and Krippendorff (2007) report that alpha should not fall below .70, with .80 as the target minimum for stability.
+
+The Stability Procedure and a Fresh Sample
+A pilot version of this procedure was run on 23 items (11 comments, 12 video segments) and produced the reliability figures reported in the pilot; the procedure described here applies to the full corpus. The stability check re-coded 9 of the 86 video segments. At least 48 hours elapsed after the first coding pass. First codes were hidden by keeping the first pass in a separate spreadsheet that was not opened until after the second pass was complete. The re-coded items were drawn from the same sample set aside before building and revising the codebook, by assigning a number to every item in the corpus and using a random number generator.
+
+When It Fails, and Reporting a Disappointing Number
+If coding differed enough to make alpha lower than .70, another definition would be added to account for the discrepancy. To prevent abuse of this rule, this can happen only once. After one revised attribute, the data would be marked unstable and the reason defined. All changes are marked with date, time, and reason. The final alpha is reported even if it is below .70, with a statement of which categories were unstable and what the disagreement revealed about the codebook.
+
+Single-Coder Safeguards
+Every category's inclusion and exclusion rule was written before coding began, and will not change after the full pass except for the one corrective revision allowed. The codebook is frozen and any change dated and explained. Chat was coded in order from oldest to newest, and video in reverse from ending to beginning.
+
+Second-Coder Counterfactual
+If a second coder were available, they would be trained on a middle set of items not used in the main corpus, then disagreements resolved by fixing the rule and trying again. Unresolved cases go to the ambiguous-case log. Sample size would increase to 15% for a more stable estimate of alpha. Krippendorff's alpha would be reported as an intercoder agreement statistic, since it works with more than one coder. If the codebook produced poor reliability (under .70), the definition would be resolved with the same predetermined limit that only a single change be made. After one change, the result is final even if reliability is poor, and it should be stated as an unreliable attribution. The hardest coding is on the video — understanding the inference of the imagery to the individual of having agency or not having agency. A possible change in the duration of the video segment from one minute to three could make the inference easier.

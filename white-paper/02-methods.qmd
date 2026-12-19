@@ -1,57 +1,37 @@
 # Methods
 
-<!--
-WHAT GOES HERE (Methods row, 55 points, the largest row)
+To create a data set I gathered 2561 Youtube comments then separated english, worded comments on each episode. 300 YouTube comments total with 150 drawn at random from each of Episodes 7 and 8 (seed 20261119). 86 one-minute video segments, 43 per episode were coded in order from beginning to end. Two variables: episodic/thematic framing of comments and agency depiction of video. A single coder; intracoder stability was implemented from Krippendorff's α = 0.738 on a 9-segment re-code with 89% agreement.
+The method is purposive sampling of two complete episodes and about 10% of the comment threads. Purposive sampling is justified because the study requires content that is about poverty, publicly available, and paired with an active comment section. Criteria that random sampling from YouTube would not reliably meet. What the method lets me estimate is the distribution of framing categories within this corpus. What proportion of comments are episodic versus thematic, and what proportion of segments depict agency versus passivity. What it does not let me estimate is the distribution of those categories in poverty media at large, because the corpus was chosen for fit rather than drawn at random. No inferential claim about a wider population is made.
 
-Another researcher should be able to repeat your study from this section alone. Write it as
-what you DID. Paste and revise from your Research Proposal, Extended Codebook and Reliability
-Protocol, and Sampling Plan and Pilot.
-
-Methods cannot reach full credit without all three transparency markers: Data Provenance,
-Reliability, and Pre-registration and Departures. Each has its own heading below.
--->
 
 ## Unit of Analysis
 
-<!-- Write or paste here: what one case is in your study. -->
+The unit of analysis is one YouTube comment (top-level only) for RQ1 and one one-minute video segment for RQ3.
 
 ## Population, Frame, and Sample
 
-<!--
-Write or paste here: the population, the sampling frame, the sampling method, and the corpus
-size with the reason it is large enough.
--->
+The population is publicly available documentary and social media content about poverty produced in the U.K. between 2010 and 2025 called Benefits Street. The frame is from audience comments on Benefits Street Episodes 7 and 8. The sample is 150 randomly drawn comments per episode (seed 20261119), 300 total, and 86 one-minute video segments, 43 per episode.
+
 
 ## Data Provenance
 
-<!--
-Transparency marker 1. Write or paste here: the source of the material, the date range it
-covers, what you excluded, and why.
--->
+YouTube comments were collected on October 30, 2026. Excluded from the corpus: replies (identified by the dot in the comment ID; 70 appeared in the initial draw), comments containing no English words, and the final partial minute of each episode (approximately 7 seconds), which did not constitute a full segment.
+
 
 ## The Codebook
 
-<!--
-Write or paste here: how the codebook was built, and each variable in a sentence or two.
-The full codebook is in appendix-codebook.qmd: "The full codebook is in Appendix A."
--->
+The codebook was built from Iyengar (1991) for episodic/thematic framing and from Daly (2025) and Hardacre et al. (2024) for agency depiction. It was piloted on 23 items, three rules were revised, and it was then frozen. Variable 2, Episodic vs. Thematic, codes whether the commenter frames poverty as a specific individual case (episodic) or a systemic issue (thematic), with codes 0 = none, 1 = episodic, 2 = thematic, 3 = both. Variable 3, Agency Depiction, codes whether the video depicts residents as having agency or as passive, with codes 0 = no depiction, 1 = passive, 2 = agentic, 3 = both. Variable 1, Poverty Attribution, was retired after the pilot; the reasons are in Appendix A. The full codebook is in Appendix A.
 
 ## Preparing the Data
 
-<!-- Write or paste here: the wrangling steps in plain words. -->
+Comments were pulled from YouTube and saved as CSV. Replies were filtered out by the dot in the comment ID, and comments containing no English were excluded. 150 comments were drawn at random from each episode using seed 20261119, producing a 300-comment coding sheet. The comments were coded in Google Sheets and exported back to CSV. Each episode was divided into one-minute segments, 43 per episode, and coded in a separate sheet. Codes were joined back to the analysis table by comment ID.
 
 ## Reliability
 
-<!--
-Transparency marker 2. Write or paste here, from your pilot re-code (there is no second
-re-code): the statistic, its value, the procedure, the threshold you set, and one sentence
-naming the single-coder limitation as such.
--->
+Krippendorff's alpha was used, with a threshold of .70 (Hayes & Krippendorff, 2007). In the pilot, 23 items were coded twice seven days apart with first-pass codes hidden: Variable 2 agreed on 6 of 11 items (54.5%) and Variable 3 on 9 of 12 items (75%). For the full-sample stability check, 9 of the 86 video segments (10%) were re-coded at least 48 hours after the first pass with the first codes hidden; agreement was 8 of 9 items (89%) and Krippendorff's alpha was 0.738, above the .70 threshold. Because I am the sole coder, this figure is intracoder stability, not intercoder agreement, and it is a weaker claim than agreement between two coders.
+
 
 ## Pre-registration and Departures
 
-<!--
-Transparency marker 3. Write or paste here: the dated pre-registration file in your project
-repository, cited by its path and its commit, and every place your study departed from it,
-each with its reason.
--->
+Pre-registration: data/Sampling Plan and Pilot 11-10.pdf, dated 9 November 2026, committed at 0b8ebfe.
+

@@ -1,30 +1,36 @@
 # Introduction
 
-<!--
-WHAT GOES HERE (Introduction and framing row, 25 points)
-
-Paste and revise from your Research Proposal.
-
-- Your question, why it matters now, and the gap in what is known.
-- Your theoretical lens, and one rival lens that would predict something different.
-- Your research questions or hypotheses, each one traceable to the theory section.
--->
 
 ## The Question and the Gap
 
-<!-- Write or paste here: the question, why it matters now, and the gap, with sources cited. -->
+The reactions to poverty can be heartless and negative, creating ragebait, media that drives hate, from even the most positive framing, and creating spinoff media labels like "poverty porn" from the media itself (Paterson et al., 2016), and the old "welfare queen" for the people depicted (Rose & Baumgartner, 2013). Media framing of poverty in documentaries and social media shapes public attitudes toward broke and poor people, influencing support for or opposition to structural solutions (Gilens, 1996; Rose & Baumgartner, 2013). This matters because the context of poverty representation has shifted from traditional news media to algorithmically mediated platforms or social media like YouTube, where poverty narratives are disseminated, circulated, and contested differently than in legacy media like broadcast television.
+
+Studies of audience response to poverty depictions in media have looked into Twitter and public focus groups (Paterson et al., 2016; van der Bom et al., 2018). Other studies of framing have examined the content itself (Gilens, 1996; Rose & Baumgartner, 2013). My research here looks at the social media directly connected to the media in the form of the comments on the YouTube channel, not the Channel 4 original airing. I have seen the reactions of the audience in the comments sections of media like this, and it gives a stark look at how audiences frame a given topic, like poverty. My research here asks if that framing is already there in the viewer's perception or content made. For example, if a person watches a news story on something framed as positive, will the comments reflect that, or will they be negative because the person codes that media as framed bad.
+
+The stakes of getting the answer wrong are high because framing patterns that persist across media platforms continue to shape policy attitudes (Rose & Baumgartner, 2013). Misreading how framing operates means misreading how to go about correcting the issues that have made poverty systemic, like the persistent label, the welfare queen (Rose & Baumgartner, 2013).
+
+This topic is of special interest to me since I have seen it all around us — how poverty destroys lives, can cripple countries, and is a plague on humanity. Seeing firsthand the damage caused by a simple lack of basic resources, like water, is hard enough to be exposed to every day, but then to have misrepresentation or pure hate for showing the fundamental reality of so many is a cause I feel deserves further research. Thankfully there are many scholars that see the same types of issues (Gilens, 1996; Rose & Baumgartner, 2013).
+
+The social and cultural context of the welfare queen, created for political gain, seems like a crime that hasn't been fixed yet (Rose & Baumgartner, 2013). Addressing these issues of poverty representation can help fix this very issue of stereotypes making policy. This study looks at the difference between "broke," a temporary state where a person retains the assets needed to re-enter the economy, and "poor," a condition where the infrastructure of participation is absent. Media framing often collapses the two, treating poverty as a temporary setback rather than a structural condition, and this collapse is central to how stigmatizing narratives operate (Rose & Baumgartner, 2013).
+
+This study extends poverty framing research beyond traditional news into documentary and social media, where algorithmic recommendation shapes what audiences see and sometimes believe (Hardacre et al., 2024). These studies converge on the claim that media framing of poverty shapes public attitudes and policy, and that this framing has grown increasingly negative over time (Rose & Baumgartner, 2013). The studies disagree on mechanism, Gilens (1996) emphasizes racial bias, Rose and Baumgartner focus on framing shifts, and Hardacre et al. (2024) isolate individual-level cognitive effects. The studies also qualify each other, Gilens's racial findings are not era-specific but incomplete, and Hardacre et al. 's experiment cannot capture long term or real world exposure. The shared limitation is context and method, all examine traditional news or advertising media, none examine documentary or social media framing, and none distinguish between broke and poor framing. The literature establishes that framing matters, but leaves open how framing operates in algorithmically mediated spaces and how audiences distinguish between broke and poor descriptions.
+Research on poverty porn has shown that audiences collaboratively construct negative stereotypes, and that negative portrayals lower perceived agency (Hardacre et al., 2024; Paterson et al., 2016). This study argues that episodic framing of poverty produces negative stereotype reactions in comments, whether the representation is positive or negative.
+Gilens conducted a content analysis through history of news, and van der Bom et al. looked at some economic class reaction of the audience but none have looked at the comments directly connected to the media on youtube.
+
+
+
 
 ## The Theoretical Lens
 
-<!-- Write or paste here: your lens, and what it leads you to expect. -->
-
+Uses and gratifications theory predicts that audiences select poverty content to satisfy emotional needs, not to receive accurate information. Under this lens, the persistence of stigmatizing poverty frames is not evidence of media power but of audience preference. Framing theory predicts the opposite: that repeated exposure to episodic and individual blame framing shapes audience understanding regardless of what they sought (Iyengar, 1991). These predictions diverge on the same data.
 ## A Rival Lens
 
-<!-- Write or paste here: one rival lens, and what it would predict instead. -->
+A Uses and gratifications lens would predict that poverty content exists because audiences seek emotional gratification, specifically the moral validation of feeling superior to the poor (Ruggiero, 2000). Recent research on rage bait shows this mechanism in operation. Content designed to trigger outrage and contempt generates engagement because audiences want the emotional payoff, not the information. If U&G is correct, framing is a response to audience demand rather than a cause of audience attitudes (Ruggiero, 2000).
 
 ## Research Questions and Hypotheses
 
-<!--
-Write or paste here: each research question or hypothesis on its own line, numbered
-(RQ1, H1, H2), each one following from the lens above.
--->
+Through framing theory this study examines how poverty is represented in a documentary setting then how an audience reacts to the video. Question 2, during the coding pilot, was found to be so close to question 1 that it was omitted as part of clarifying definitions in the code book, and was documented in the code book modifications before coding began.
+	1. How is poverty coded in documentary and social media content comments, specifically regarding episodic versus thematic coding?
+	3. How is agency depicted in documentary and social media portrayals of poverty, are poor people framed as active agents or passive subjects?
+By looking at each comment we can see if its connotation is episodic or thematic giving a clear snapshot of attitudes in the audiences of Benefits Street.
+

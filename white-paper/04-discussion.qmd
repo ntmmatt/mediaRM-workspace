@@ -1,31 +1,27 @@
 # Discussion
 
-<!--
-WHAT GOES HERE (Discussion row, 40 points)
-
-Now say what the results mean. The rubric looks for each heading below.
--->
-
+This study asked how poverty is framed in audience comments on Benefits Street and how the video depicts residents. The comments were overwhelmingly episodic, and the video depicted residents as overwhelmingly passive. Taken together, the film and its audience framed poverty the same way the theory predicts: episodic frames lead audiences to blame individuals, and passive depictions reinforce that frame. The rival lens, uses and gratifications, would predict that audiences seek out poverty content for emotional gratification (Ruggiero, 2000). The data cannot rule that out — commenters may have come for the outrage. But the content and the reception agree, which is what framing theory predicts and what U&G does not need to explain.
 ## The Findings and the Theory
 
-<!--
-Write here: what the findings mean within the theoretical literature. Which lens, yours or the
-rival, do they fit better, and where?
--->
+Of the comments that framed poverty as either individual or systemic, 85% blamed individuals. In the video, 82.5% of segments depicted residents as passive. The film and its audience pointed in the same direction: the documentary showed passivity, and commenters read that passivity as individual failing.
+
+This fits framing theory. Episodic frames focus on individuals and lead audiences to blame individuals; thematic frames focus on systems and lead audiences to blame systems (Iyengar, 1991). The comments were overwhelmingly episodic, and the video's passive depiction is the visual form of the same individualizing frame. Hall's encoding/decoding model explains the link: the footage is encoded with meaning, and audiences decode it through dominant, negotiated, or oppositional readings (Hall, 1973). Here the dominant reading prevailed.
+
+The rival lens, uses and gratifications, would predict that audiences seek out poverty content for emotional gratification (Ruggiero, 2000). The data cannot rule that out — commenters may have come for the outrage. But the content and the reception agree, which is what framing theory predicts and what U&G does not need to explain.
 
 ## Significance and Size
 
-<!--
-Write here: whether each result was statistically significant, and, separately, how big the
-effect is in practice. Describe each effect size accurately: a small effect is small, even
-when p is below .05.
--->
+Both main findings are statistically significant and large. The episodic proportion was 84.6%, 95% CI [78.6, 89.4], p < .001. The passive proportion was 82.5%, 95% CI [70.9, 90.9], p < .001. These are not marginal results; the confidence intervals sit well away from an even split.
 
+The episode comparison is significant but small. Comments differed by episode, χ²(3) = 20.41, p < .001, with Cramér's V = 0.24 — a small-to-moderate association. The agency comparison by episode was not significant, χ²(3) = 4.70, p = .195, V = 0.14, and two expected counts fell below 5, so that test should be read cautiously. The passive-dominance pattern held in both episodes.
+
+The point to keep separate: with 35,000-odd data points in the Twitch worksheets, significance is cheap. Here the sample is smaller, so significance is meaningful — but the effect sizes, not the p-values, are what say how large the pattern is.
 ## Limits
 
-<!--
-Write here: the study's limits, stated honestly. Include:
-- the single-coder design: one person coded every case,
-- the second-coder counterfactual: what a second coder would have added, and which finding
-  is most at risk without one.
--->
+Because I am the sole coder, intercoder reliability cannot be calculated. The reliability figure is intracoder stability — the consistency of one coder across two occasions — and it is a weaker claim than agreement between two coders (Hayes & Krippendorff, 2007). The pilot agreed on 15 of 23 items (65.2%), and the full-sample re-code of 9 video segments reached α = 0.738 with 89% agreement, above the .70 threshold.
+
+A second coder would have added an independent check on the agency coding, which is the hardest call in the study. If a second coder were available, I would train them on a middle set of items not used in the main corpus, resolve disagreements by fixing the rule and trying again, and send unresolved cases to the ambiguous-case log. I would increase the re-code sample to 15% of comments and several episodes for a more stable estimate of alpha. The finding most at risk without a second coder is the agency depiction: reading agency from one-minute segments of human behavior, without full context, is the inference most open to disagreement.
+
+Other limits: the corpus is two episodes of one documentary in the U.K., so no conclusion extends beyond that scope. The 300 comments were drawn from the YouTube channel, not anchored to timestamps, so commenters may not have been responding to the episode they were pulled from. General negativity and rage-bait behavior in online comments were not controlled for.
+
+

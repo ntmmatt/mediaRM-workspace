@@ -1,0 +1,16 @@
+[1] "Variable 2: Episodic vs. Thematic (comments)"
+Reliability: Krippendorff's alpha
+
+  Items coded          11
+  Observed agreement   0.55
+  Krippendorff's alpha 0.413  (moderate (Landis & Koch 1977))
+
+  The same number, without v2v: irr::kripp.alpha(rbind(pass_1, pass_2), method = "nominal"), with the codes numbered
+[1] "Variable 3: Agency Depiction (video segments)"
+Reliability: Krippendorff's alpha
+
+  Items coded          12
+  Observed agreement   0.75
+  Krippendorff's alpha 0.665  (substantial (Landis & Koch 1977))
+
+  The same number, without v2v: irr::kripp.alpha(rbind(pass_1, pass_2), method = "nominal"), with the codes numbered

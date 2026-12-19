@@ -3,9 +3,8 @@ project:
   output-dir: docs
 
 book:
-  title: "Your White Paper's Title"
-  author: "Your Name"
-  # The PDF is always docs/white-paper.pdf, whatever your title is.
+  title: "Framing Poverty in Audience Comments: Benefits Street and the Limits of Representation"
+  author: "Matt Foster"
   output-file: "white-paper"
   chapters:
     - index.qmd
@@ -18,14 +17,11 @@ book:
   appendices:
     - appendix-codebook.qmd
 
-# Every code chunk runs from your workspace's top folder: the folder whose name is at the top of
-# VS Code's Explorer. That is where R starts when you run a line in VS Code, too. So a line that
-# worked in your worksheet, such as read_rds("data/my_analysis.RDS"), works here unchanged.
 knitr:
   opts_knit:
     root.dir: ".."
 
-# The paper shows each chunk's table or figure, not its code or its messages.
+
 execute:
   echo: false
   warning: false

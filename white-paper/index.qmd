@@ -1,19 +1,5 @@
 # Abstract {.unnumbered}
 
-<!--
-WHAT GOES HERE (Abstract and references row, 15 points, shared with references.qmd)
+Poverty framing shows how the poor are represented and how that representation shapes support for or opposition to structural solutions (Gilens, 1996; Rose & Baumgartner, 2013). Policy that could help people in these situations get the resources they need for basic class mobility remains contested. Using a documentary about poverty representation called Benefits Street, which first aired on Channel 4 in 2014, that was shot on James Turner Street in Birmingham, and showed residents living on government benefits or welfare, I examine how representation of poverty leads audiences to frame poverty either as thematic or episodic (Iyengar, 1991). I used 300 YouTube comments, 150 drawn at random from Episodes 7 and 8 respectively. 86 one-minute video segments were selected, with 43 per episode. Two variables were coded: framing from comments and agency depiction from the video segments (Iyengar, 1991). I was the single coder, so intracoder stability was assessed using Krippendorff's α = 0.738 on a 9-segment re-code with 89% agreement (Hayes & Krippendorff, 2007). What the data showed was 84.6% of comments that framed poverty one way or the other were episodic, against 15.4% thematic (95% CI [78.6, 89.4], p < .001). In the video, 82.5% of segments depicted residents as passive rather than agentic (95% CI [70.9, 90.9], p < .001). These findings show that the documentary depicted residents as passive and the audience read that depiction as episodic, meaning the film and its audience framed poverty the same way.
 
-Write this part last, after the other sections are done.
-
-- 150 to 250 words, in one paragraph, under the Abstract heading above.
-- Four parts: your question, your method, your main finding, and what it means.
-- Then, on its own line below the abstract, name your citation and reporting style in one
-  sentence, for example: References and statistics follow APA 7th edition.
-  Any one style is fine (APA 7 is one option); use it the same way throughout.
-
-Also change two lines in _quarto.yml (the file at the top of this folder):
-title: "Your White Paper's Title"  and  author: "Your Name".
-
-These gray notes between the arrow marks never show in your paper. Delete them when you are
-done, or leave them: they cost nothing.
--->
+References and statistics follow APA 7th edition.
